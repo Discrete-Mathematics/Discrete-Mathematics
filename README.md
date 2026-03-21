@@ -9,5 +9,4 @@ I'm Haoyu Zou, an undergraduate in China University of Mining & Technology, Beij
 ## Contact me at   
 - QQ:      914279795  
 - WeChat:  A914279795   
-- zhihu:   https://www.zhihu.com/people/ni-ming-yong-yong-hu-47
 - E-mail:   2310402230@student.cumtb.edu.cn
