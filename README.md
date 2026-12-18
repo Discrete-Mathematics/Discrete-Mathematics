@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Haoyu Zou, an undergraduate in China University of Mining & Technology, Beijing who major in artificial intelligence.  
+I'm Haoyu Zou, an undergraduate at China University of Mining & Technology-Beijing who majors in artificial intelligence. And I'll be pursuing a direct-entry PhD in computer technology at Huazhong University of Science and Technology starting in Fall 2027.
 
 - ✏️ Artificial Intelligence  
 - ⚡ TouHou and Anime Fan
